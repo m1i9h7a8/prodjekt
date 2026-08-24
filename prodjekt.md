@@ -68,4 +68,4 @@ git commit -m "lesson 1-7 expense tracker"
 
 CLI expense tracker без збереження даних.
 
-
+треба додати перевірку балланса, скільки грошей зараз у гаманці взагалі
